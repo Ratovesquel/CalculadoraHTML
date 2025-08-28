@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <title>Calculadora simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- List to do 
+ - general history that opens in anothes table
+ - ()-->
+<body>
+    <div class="calculator">
+        <div class="display">
+            <input id="history" readonly>
+            <input id="current" readonly>
+        </div>
+        <div class="buttons">
+            <button onclick="clearPainel(this)" id="clear">C</button>
+            <button onclick="deleteLast()" id="delete">D</button>
+            <button onclick="signalEntry(this)" class="signal">%</button>
+            <button onclick="signalEntry(this)" class="signal">/</button>
+
+            <button onclick="entry(this)">7</button>
+            <button onclick="entry(this)">8</button>
+            <button onclick="entry(this)">9</button>
+            <button onclick="signalEntry(this)" class="signal">*</button>
+
+            <button onclick="entry(this)">4</button>
+            <button onclick="entry(this)">5</button>
+            <button onclick="entry(this)">6</button>
+            <button onclick="signalEntry(this)" class="signal">-</button>
+
+            <button onclick="entry(this)">1</button>
+            <button onclick="entry(this)">2</button>
+            <button onclick="entry(this)">3</button>
+            <button onclick="signalEntry(this)" class="signal">+</button>
+
+            <button onclick="entry(this)" id="zero">0</button>
+            <button onclick="comma(this)">,</button>
+            <button onclick="equalCalc()" id="equal">=</button>
+        </div>
+        <div class="options">
+            
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
