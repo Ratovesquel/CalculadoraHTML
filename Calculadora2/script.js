@@ -6,6 +6,7 @@ result = "";
 signals = ["%", "/", "*", "-", "+", ","]
 
 
+// Clear --------------------------
 function clearPainel(){
     current.value = "";
     signalValidation = false;
@@ -48,6 +49,7 @@ function comma(button){
     }
 }
 
+// Equal --------------------------
 function equalCalc(){
     history.value = current.value + " =";
     try {
@@ -59,4 +61,3 @@ function equalCalc(){
         current.value = "Erro";
     }
 }
-//delimitar lenth
